@@ -1,20 +1,16 @@
 [project]
-name = "proj1"
+name = "si_crew"
 version = "0.1.0"
-description = "proj1 using crewAI"
+description = "si_crew using crewAI"
 authors = [{ name = "Your Name", email = "you@example.com" }]
 requires-python = ">=3.10,<3.14"
 dependencies = [
-    "crewai[tools]==1.14.4"
+    "crewai[tools]>=1.14.6"
 ]
 
 [project.scripts]
-proj1 = "proj1.main:run"
-run_crew = "proj1.main:run"
-train = "proj1.main:train"
-replay = "proj1.main:replay"
-test = "proj1.main:test"
-run_with_trigger = "proj1.main:run_with_trigger"
+si_crew = "si_crew.main:run"
+run_crew = "si_crew.main:run"
 
 [build-system]
 requires = ["hatchling"]

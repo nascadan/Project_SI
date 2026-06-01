@@ -1,0 +1,16 @@
+phishing_analysis_task:
+  description: >
+    Analyze the following email details:
+    - Date: {email_date}
+    - Sender: {email_sender}
+    - Subject: {email_subject}
+    - Body: {email_body}
+    - Files/Attachments: {email_files}
+    - Headers/Metadata: {email_headers}
+
+    Perform a thorough evaluation applying your smart rules.
+    Decide if this is a phishing email ('yes') or a legitimate email ('no').
+    Your final decision MUST be printed on the last line of your output as exactly "yes" or "no".
+  expected_output: >
+    A brief analysis explaining the findings, followed by the final decision on the very last line: 'yes' or 'no'.
+  agent: phishing_analyst
